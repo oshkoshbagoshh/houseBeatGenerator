@@ -32,10 +32,10 @@
     "midi-player-js": "^2.0.5",
     "midi-writer-js": "^1.6.0",
     "sprintf-js": "^1.1.2",
-    "tmp": "0.0.33"
+    "tmp": "0.2.5"
   },
   "devDependencies": {
-    "eslint": "^5.13.0",
+    "eslint": "^10.2.0",
     "eslint-config-standard": "^12.0.0",
     "eslint-plugin-import": "^2.16.0",
     "eslint-plugin-node": "^8.0.1",
